@@ -1,0 +1,3585 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire Jeanne & Jeannette ✨</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #9c27b0;
+            --primary-light: #d05ce3;
+            --primary-dark: #6a0080;
+            --secondary-color: #2196f3;
+            --secondary-light: #6ec6ff;
+            --secondary-dark: #0069c0;
+            --accent-color: #ff9800;
+            --light-color: #f8f9fa;
+            --dark-color: #333;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--dark-color);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Page d'accueil */
+        .page {
+            display: none;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Carte d'anniversaire animée */
+        .birthday-card {
+            background: linear-gradient(145deg, white, #f8f8f8);
+            border-radius: 24px;
+            padding: 40px;
+            margin: 40px auto;
+            box-shadow: var(--shadow);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            max-width: 800px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0.5deg); }
+            50% { transform: translateY(-20px) rotate(-0.5deg); }
+        }
+
+        .birthday-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(156, 39, 176, 0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        .birthday-card h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .birthday-card .tagline {
+            font-size: 1.5rem;
+            color: var(--secondary-dark);
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+            animation: slideIn 1s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* Boutons principaux */
+        /* Remplacer la section .main-buttons et .main-btn existante par ceci */
+
+.main-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 50px;
+    perspective: 1000px;
+}
+
+.main-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border: none;
+    transform-style: preserve-3d;
+    transform: translateZ(0);
+    box-shadow: 
+        0 15px 35px rgba(0, 0, 0, 0.2),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 0 15px rgba(255, 255, 255, 0.3),
+        0 0 0 4px rgba(255, 255, 255, 0.1),
+        0 0 30px rgba(156, 39, 176, 0.3);
+}
+
+.main-btn i {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    transition: var(--transition);
+    filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.3));
+    transform: translateZ(20px);
+}
+
+.main-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        135deg, 
+        rgba(255, 255, 255, 0.4) 0%, 
+        rgba(255, 255, 255, 0.1) 50%, 
+        transparent 100%
+    );
+    border-radius: 50%;
+    transform: translateZ(-1px);
+    animation: shimmer 3s infinite linear;
+}
+
+.main-btn::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border-radius: 50%;
+    background: linear-gradient(
+        145deg, 
+        transparent 0%, 
+        rgba(255, 255, 255, 0.2) 50%, 
+        transparent 100%
+    );
+    transform: translateZ(-5px);
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.main-btn span {
+    position: relative;
+    z-index: 2;
+    transform: translateZ(15px);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.main-btn:hover {
+    transform: translateY(-10px) translateZ(20px) rotateX(5deg);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.3),
+        0 10px 20px rgba(0, 0, 0, 0.2),
+        inset 0 0 20px rgba(255, 255, 255, 0.4),
+        0 0 0 6px rgba(255, 255, 255, 0.15),
+        0 0 50px rgba(156, 39, 176, 0.6);
+    animation: pulse-glow 1.5s infinite alternate;
+}
+
+.main-btn:hover i {
+    transform: translateZ(30px) scale(1.2);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4));
+    animation: icon-float 1s infinite alternate ease-in-out;
+}
+
+.main-btn:hover::after {
+    opacity: 1;
+    transform: translateZ(-5px) rotate(45deg);
+    animation: rotate-shine 3s infinite linear;
+}
+
+/* Bouton Jeannette (second bouton) */
+.main-btn:nth-child(2) {
+    background: linear-gradient(145deg, var(--secondary-color), var(--secondary-dark));
+    box-shadow: 
+        0 15px 35px rgba(0, 0, 0, 0.2),
+        0 5px 15px rgba(0, 0, 0, 0.1),
+        inset 0 0 15px rgba(255, 255, 255, 0.3),
+        0 0 0 4px rgba(255, 255, 255, 0.1),
+        0 0 30px rgba(33, 150, 243, 0.3);
+}
+
+.main-btn:nth-child(2):hover {
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.3),
+        0 10px 20px rgba(0, 0, 0, 0.2),
+        inset 0 0 20px rgba(255, 255, 255, 0.4),
+        0 0 0 6px rgba(255, 255, 255, 0.15),
+        0 0 50px rgba(33, 150, 243, 0.6);
+}
+
+/* Animations supplémentaires */
+@keyframes shimmer {
+    0% {
+        transform: translateZ(-1px) rotate(0deg) scale(1);
+    }
+    50% {
+        transform: translateZ(-1px) rotate(180deg) scale(1.05);
+    }
+    100% {
+        transform: translateZ(-1px) rotate(360deg) scale(1);
+    }
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 
+            0 25px 50px rgba(0, 0, 0, 0.3),
+            0 10px 20px rgba(0, 0, 0, 0.2),
+            inset 0 0 20px rgba(255, 255, 255, 0.4),
+            0 0 0 6px rgba(255, 255, 255, 0.15),
+            0 0 50px rgba(156, 39, 176, 0.6);
+    }
+    100% {
+        box-shadow: 
+            0 25px 50px rgba(0, 0, 0, 0.3),
+            0 10px 20px rgba(0, 0, 0, 0.2),
+            inset 0 0 20px rgba(255, 255, 255, 0.4),
+            0 0 0 6px rgba(255, 255, 255, 0.15),
+            0 0 70px rgba(156, 39, 176, 0.8);
+    }
+}
+
+@keyframes icon-float {
+    0% {
+        transform: translateZ(30px) scale(1.2);
+    }
+    100% {
+        transform: translateZ(35px) scale(1.3);
+    }
+}
+
+@keyframes rotate-shine {
+    0% {
+        transform: translateZ(-5px) rotate(0deg);
+    }
+    100% {
+        transform: translateZ(-5px) rotate(360deg);
+    }
+}
+
+/* Ajout d'un effet de rebond au clic */
+.main-btn:active {
+    transform: translateY(-5px) translateZ(10px) scale(0.95);
+    transition: all 0.1s ease;
+}
+
+/* Effet de particules flottantes autour des boutons */
+.main-btn::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.particle {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: float-particle 3s infinite ease-in-out;
+}
+
+@keyframes float-particle {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    0% {
+        transform: translate(var(--x), var(--y)) scale(0);
+    }
+    100% {
+        transform: translate(var(--tx), var(--ty)) scale(0);
+    }
+}
+        /* Écran de choix du jeu */
+        .choice-screen {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        
+        }
+
+        .choice-screen h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .twin-choice {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .twin-btn {
+            width: 250px;
+            height: 250px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .twin-btn i {
+            font-size: 5rem;
+            margin-bottom: 20px;
+        }
+
+        .twin-btn:nth-child(1) {
+            background: linear-gradient(145deg, var(--primary-light), var(--primary-dark));
+        }
+
+        .twin-btn:nth-child(2) {
+            background: linear-gradient(145deg, var(--secondary-light), var(--secondary-dark));
+        }
+
+        .twin-btn:hover {
+            transform: translateY(-15px) scale(1.05);
+        }
+
+        .twin-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(100%);
+            transition: transform 0.5s;
+        }
+
+        .twin-btn:hover::before {
+            transform: translateY(0);
+        }
+
+        /* Quiz */
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quiz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .quiz-title {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .score-display {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            background: rgba(255, 152, 0, 0.1);
+            padding: 10px 20px;
+            border-radius: 50px;
+            animation: pulse 2s infinite;
+        }
+
+        .question-container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin-bottom: 40px;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        .question-text {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--dark-color);
+            line-height: 1.4;
+        }
+
+        .options-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .options-container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .option-btn {
+            padding: 20px;
+            border: 2px solid transparent;
+            border-radius: 15px;
+            background: rgba(156, 39, 176, 0.05);
+            font-size: 1.2rem;
+            text-align: left;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .option-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            background: rgba(156, 39, 176, 0.1);
+        }
+
+        .option-btn.correct {
+            background: rgba(76, 175, 80, 0.2);
+            border-color: #4caf50;
+            animation: correctAnswer 0.8s ease-out;
+        }
+
+        .option-btn.incorrect {
+            background: rgba(244, 67, 54, 0.2);
+            border-color: #f44336;
+            animation: incorrectAnswer 0.8s ease-out;
+        }
+
+        @keyframes correctAnswer {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        @keyframes incorrectAnswer {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        .feedback {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 20px;
+            height: 40px;
+            animation: fadeIn 0.5s;
+        }
+
+        .correct-feedback {
+            color: #4caf50;
+        }
+
+        .incorrect-feedback {
+            color: #f44336;
+        }
+
+        /* Résultat du jeu */
+        .result-container {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            padding: 50px;
+            box-shadow: var(--shadow);
+            animation: fadeIn 1s ease-out;
+        }
+
+        .result-title {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        .score-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: conic-gradient(var(--accent-color) 0% 80%, #eee 80% 100%);
+            margin: 0 auto 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            animation: rotate 3s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0); }
+            to { transform: rotate(360deg); }
+        }
+
+        .score-circle::before {
+            content: '';
+            position: absolute;
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            background: white;
+        }
+
+        .score-value {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            position: relative;
+            z-index: 1;
+        }
+
+        .result-message {
+            font-size: 1.8rem;
+            color: var(--secondary-dark);
+            margin-bottom: 40px;
+            line-height: 1.5;
+        }
+
+        .result-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .action-btn i {
+            font-size: 1.5rem;
+        }
+
+        .action-btn:hover {
+            transform: translateY(-5px);
+        }
+
+        .replay-btn {
+            background: linear-gradient(to right, var(--primary-color), var(--primary-light));
+            color: white;
+        }
+
+        .change-btn {
+            background: linear-gradient(to right, var(--secondary-color), var(--secondary-light));
+            color: white;
+        }
+
+        .home-btn {
+            background: linear-gradient(to right, var(--accent-color), #ffb74d);
+            color: white;
+        }
+
+        /* Galerie */
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .gallery-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-tab {
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            background: white;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+
+        .gallery-tab.active {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .gallery-tab:hover:not(.active) {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .photos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+
+        .photo-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            height: 250px;
+            background: linear-gradient(45deg, var(--primary-light), var(--secondary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-item i {
+            font-size: 5rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .videos-container {
+            margin-top: 60px;
+        }
+
+        .videos-title {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .video-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 250px;
+            background: linear-gradient(45deg, var(--secondary-light), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .video-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .video-item i {
+            font-size: 5rem;
+            color: rgba(255, 255, 255, 0.7);
+            z-index: 1;
+        }
+
+        /* Message émotionnel */
+        .emotional-message {
+            max-width: 800px;
+            margin: 60px auto;
+            text-align: center;
+            background: white;
+            border-radius: 24px;
+            padding: 50px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .emotional-message::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color), var(--secondary-color));
+        }
+
+        .emotional-message h3 {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .emotional-message p {
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        .nav-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            padding: 12px 20px;
+            border-radius: 50px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+
+        .confetti {
+            position: fixed;
+            width: 15px;
+            height: 15px;
+            background-color: var(--accent-color);
+            opacity: 0;
+            z-index: 9999;
+            pointer-events: none;
+        }
+
+        /* Animations générales */
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .heartbeat {
+            animation: pulse 2s infinite;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .birthday-card h1 {
+                font-size: 2.5rem;
+            }
+            
+            .main-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .main-btn {
+                width: 180px;
+                height: 180px;
+            }
+            
+            .twin-btn {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .result-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .action-btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+            
+            .gallery-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            color: var(--dark-color);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+         /* Style pour le conteneur de la vidéo d'intro */
+    #introVideoContainer {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: black;
+        z-index: 9999;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: opacity 1s ease-out;
+    }
+
+    #introVideo {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* ou 'cover' selon l'effet souhaité */
+    }
+
+    #skipIntroBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 152, 0, 0.8);
+    color: white;
+    border: 2px solid #ff9800;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 10000;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    animation: pulse 2s infinite;
+}
+
+#skipIntroBtn:hover {
+    background: rgba(255, 152, 0, 1);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Zones de contenu importantes - ajoutez des padding pour éviter le chevauchement */
+.quiz-container,
+.result-container,
+.gallery-container,
+.choice-screen,
+.birthday-card {
+    padding-bottom: 80px; /* Espace pour le bouton flottant */
+}
+
+/* Pour les écrans mobiles, réduire le padding */
+@media (max-width: 768px) {
+    .quiz-container,
+    .result-container,
+    .gallery-container,
+    .choice-screen,
+    .birthday-card {
+        padding-bottom: 70px;
+    }
+}
+
+/* Assurez-vous que le contenu des quiz et résultats est bien visible */
+.question-container,
+.result-message,
+.emotional-message {
+    margin-bottom: 20px;
+}
+
+/* Pour la galerie, ajuster la grille de photos */
+.photos-grid {
+    margin-bottom: 40px;
+}
+
+/* Footer amélioré */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+    color: var(--dark-color);
+    font-size: 0.9rem;
+    opacity: 0.8;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+footer p {
+    line-height: 1.6;
+}
+
+/* Style pour le lien FESTOF */
+#festofLink {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 700;
+    position: relative;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+#festofLink:hover {
+    color: var(--primary-dark);
+    background: rgba(156, 39, 176, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Effet de soulignement animé */
+#festofLink::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+#festofLink:hover::after {
+    width: 100%;
+}
+
+/* Effet de badge */
+#festofLink::before {
+    content: '✨';
+    margin-right: 4px;
+    animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* Pour les mobiles */
+@media (max-width: 768px) {
+    footer {
+        padding: 25px 15px;
+        font-size: 0.85rem;
+    }
+    
+    #festofLink {
+        display: inline-block;
+        margin: 0 2px;
+    }
+}
+
+/* Lightbox - Mode plein écran */
+.lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.lightbox-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.lightbox-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.lightbox-image {
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.lightbox-image:hover {
+    transform: scale(1.02);
+}
+
+.lightbox-controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 10001;
+}
+
+.lightbox-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.lightbox-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.lightbox-info {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.lightbox-counter {
+    font-size: 16px;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+.lightbox-navigation {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    transform: translateY(-50%);
+    z-index: 10000;
+}
+
+.nav-btn-lightbox {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.nav-btn-lightbox:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.nav-btn-lightbox.hidden {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* Animation pour l'entrée/sortie */
+@keyframes lightboxIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes lightboxOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(1.1); }
+}
+
+.lightbox-container img {
+    animation: lightboxIn 0.4s ease-out;
+}
+
+.lightbox-overlay.closing img {
+    animation: lightboxOut 0.3s ease-in forwards;
+}
+
+/* Style pour les éléments de galerie modifiés */
+.photo-item {
+    cursor: zoom-in;
+}
+
+.photo-item img {
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Grille media unifiée (photos + vidéos) */
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.media-item {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+    height: 250px;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.media-item:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.media-type {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    z-index: 2;
+    backdrop-filter: blur(5px);
+}
+
+.media-type.photo {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+}
+
+.media-type.video {
+    background: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+}
+
+.media-play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    z-index: 2;
+    opacity: 0;
+    transition: var(--transition);
+    border: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+.media-item:hover .media-play-btn {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.video-item:hover .media-play-btn {
+    opacity: 1;
+}
+
+.media-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 50%);
+    transition: background 0.3s ease;
+}
+
+.media-number {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    z-index: 2;
+}
+
+/* Retirer l'ancienne section vidéos */
+.videos-container {
+    display: none;
+}
+
+/* Ajoutez ces styles à la section CSS existante */
+
+/* Améliorations pour le mode plein écran sur mobile */
+@media (max-width: 768px) {
+    .lightbox-container {
+        padding: 10px;
+    }
+    
+    .lightbox-image,
+    #fullscreenVideo {
+        max-height: 80vh !important;
+    }
+    
+    .nav-btn-lightbox {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+    
+    .lightbox-info {
+        bottom: 15px;
+        font-size: 16px;
+    }
+    
+    .lightbox-counter {
+        font-size: 14px;
+    }
+}
+
+/* Pour les vidéos en aperçu */
+.video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.media-item:hover .video-thumbnail {
+    transform: scale(1.05);
+}
+
+/* Animation pour le bouton play */
+.media-play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    z-index: 2;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.media-play-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Carrousel pour le lightbox */
+.lightbox-slide {
+    position: relative;
+    padding: 20px;
+}
+
+.lightbox-slide img,
+.lightbox-slide video {
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation tactile améliorée */
+.lightbox-container {
+    touch-action: pan-y pinch-zoom;
+}
+
+/* Plein écran pour les vidéos */
+#fullscreenVideo {
+    width: 100%;
+    height: auto;
+    max-height: 90vh;
+    background: #000;
+}
+
+/* Ajoutez à votre section CSS */
+.video-thumb-container {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, var(--secondary-light), var(--primary-light));
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.video-thumb-container:hover {
+    transform: scale(1.02);
+}
+
+.media-play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    z-index: 2;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+.media-play-btn:hover {
+    background: rgba(0, 0, 0, 0.9);
+    transform: translate(-50%, -50%) scale(1.1);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Styles pour les aperçus vidéo */
+.video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+.video-thumbnail:hover {
+    transform: scale(1.05);
+}
+
+/* Bouton play pour les vidéos en aperçu */
+.media-play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+    z-index: 2;
+    transition: all 0.3s ease;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.media-item:hover .media-play-btn {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Overlay amélioré pour les vidéos */
+.media-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.4), transparent 50%);
+    border-radius: 20px;
+    transition: background 0.3s ease;
+    pointer-events: none;
+}
+
+/* Indication que c'est cliquable */
+.media-item {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animation pour l'aperçu vidéo */
+@keyframes videoPreview {
+    0% { opacity: 0.8; }
+    50% { opacity: 1; }
+    100% { opacity: 0.8; }
+}
+
+.media-item.video-loading .video-thumbnail {
+    animation: videoPreview 2s infinite;
+}
+
+/* Indication "chargement" pour les vidéos */
+.video-loading-indicator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 14px;
+    background: rgba(0,0,0,0.7);
+    padding: 5px 10px;
+    border-radius: 10px;
+    z-index: 3;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.media-item:hover .video-loading-indicator {
+    opacity: 1;
+}
+
+/* Styles pour les différents scores */
+.score-low {
+    background: conic-gradient(#f44336 0% 20%, #eee 20% 100%) !important;
+}
+
+.score-medium {
+    background: conic-gradient(#ff9800 0% 60%, #eee 60% 100%) !important;
+}
+
+.score-high {
+    background: conic-gradient(#4caf50 0% 90%, #eee 90% 100%) !important;
+}
+
+.score-perfect {
+    background: conic-gradient(#9c27b0 0% 100%, transparent 100% 100%) !important;
+    animation: rainbow 3s linear infinite, rotate 3s linear infinite !important;
+}
+
+@keyframes rainbow {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+/* Animation pour le score parfait */
+.score-perfect::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    background: linear-gradient(45deg, 
+        #ff0000, #ff9900, #ffff00, #00ff00, 
+        #00ffff, #0000ff, #9900ff, #ff00ff);
+    border-radius: 50%;
+    z-index: -1;
+    animation: rainbow-border 2s linear infinite;
+    filter: blur(10px);
+}
+
+@keyframes rainbow-border {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.score-perfect .score-value {
+    animation: pulse 1s infinite, color-change 3s infinite !important;
+}
+
+@keyframes color-change {
+    0% { color: #ff0000; }
+    25% { color: #00ff00; }
+    50% { color: #0000ff; }
+    75% { color: #ff00ff; }
+    100% { color: #ff0000; }
+}
+
+/* Style pour le message de résultat */
+.result-message {
+    font-size: 1.5rem !important;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.score-low ~ .result-message {
+    background: rgba(244, 67, 54, 0.1);
+    border-left: 5px solid #f44336;
+}
+
+.score-medium ~ .result-message {
+    background: rgba(255, 152, 0, 0.1);
+    border-left: 5px solid #ff9800;
+}
+
+.score-high ~ .result-message {
+    background: rgba(76, 175, 80, 0.1);
+    border-left: 5px solid #4caf50;
+}
+
+.score-perfect ~ .result-message {
+    background: rgba(156, 39, 176, 0.1);
+    border-left: 5px solid #9c27b0;
+    animation: rainbow-bg 3s infinite;
+}
+
+@keyframes rainbow-bg {
+    0% { border-left-color: #ff0000; }
+    25% { border-left-color: #00ff00; }
+    50% { border-left-color: #0000ff; }
+    75% { border-left-color: #ff00ff; }
+    100% { border-left-color: #ff0000; }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+    </style>
+</head>
+<body>
+
+    
+
+    <div id="introVideoContainer" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: black; z-index: 9999; display: flex; justify-content: center; align-items: center;">
+    <video id="introVideo" autoplay muted style="width: 100%; height: 100%; object-fit: contain;">
+        <!-- Remplacez cette source par le chemin de votre vidéo -->
+        <source src="image\WhatsApp Video 2026-01-02 at 01.00.56.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la lecture de vidéos.
+    </video>
+    <button id="skipIntroBtn" style="position: absolute; bottom: 20px; right: 20px; background: rgba(0,0,0,0.5); color: white; border: 2px solid white; padding: 10px 20px; border-radius: 25px; cursor: pointer; font-weight: bold; z-index: 10000;">
+        Passer l'intro
+    </button>
+</div>
+   <!-- Bouton de navigation (remplacez l'ancien bouton) -->
+<button class="nav-btn" id="homeBtn" title="Retour à l'accueil">
+    <i class="fas fa-arrow-left"></i>
+</button>
+
+    <!-- Page d'accueil -->
+    <div class="page active" id="homePage">
+        <div class="container">
+            <div class="birthday-card floating-element">
+                <h1>Joyeux anniversaire Jeanne & Jeannette ✨</h1>
+                <p class="tagline">Deux sourires, deux personnalités, un même lien.</p>
+                
+                <div class="main-buttons">
+                    <button class="main-btn" id="playGameBtn">
+                        <i class="fas fa-gamepad"></i>
+                        Jouer au jeu
+                    </button>
+                    <button class="main-btn" id="viewGalleryBtn">
+                        <i class="fas fa-images"></i>
+                        Voir photos & vidéos
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page de choix du jeu -->
+    <div class="page" id="choicePage">
+        <div class="container">
+            <div class="choice-screen">
+                <h2 class="heartbeat">Sur qui veux-tu répondre ?</h2>
+                
+                <div class="twin-choice">
+                    <button class="twin-btn" id="jeanneBtn">
+                        <i class="fas fa-female"></i>
+                        Jeanne
+                    </button>
+                    <button class="twin-btn" id="jeannetteBtn">
+                        <i class="fas fa-female"></i>
+                        Jeannette
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ajoutez cette nouvelle page après la page de choix du jeu -->
+<div class="page" id="galleryChoicePage">
+    <div class="container">
+        <div class="choice-screen">
+            <h2 class="heartbeat">Voir les souvenirs de qui ?</h2>
+            
+            <div class="twin-choice">
+                <button class="twin-btn" id="galleryJeanneBtn">
+                    <i class="fas fa-camera"></i>
+                    De Jeanne
+                </button>
+                <button class="twin-btn" id="galleryJeannetteBtn">
+                    <i class="fas fa-camera"></i>
+                    De Jeannette
+                </button>
+                <button class="twin-btn" id="galleryBothBtn">
+                    <i class="fas fa-users"></i>
+                    Des deux 👯‍♀️
+                </button>
+            </div>
+            
+            <button class="action-btn home-btn" id="galleryChoiceBackBtn" style="margin-top: 40px;">
+                <i class="fas fa-arrow-left"></i> Retour
+            </button>
+        </div>
+    </div>
+</div>
+
+    <!-- Page du quiz -->
+    <div class="page" id="quizPage">
+        <div class="container">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h2 class="quiz-title" id="quizPerson"></h2>
+                    <div class="score-display">Score: <span id="currentScore">0</span>/10</div>
+                </div>
+                
+                <div class="question-container">
+                    <div class="question-text" id="questionText"></div>
+                    
+                    <div class="options-container" id="optionsContainer"></div>
+                    
+                    <div class="feedback" id="feedback"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page des résultats -->
+    <div class="page" id="resultPage">
+        <div class="container">
+            <div class="result-container">
+                <h2 class="result-title heartbeat">Bravo ! 🎉</h2>
+                
+                <div class="score-circle">
+                    <div class="score-value" id="finalScore">0/10</div>
+                </div>
+                
+                <div class="result-message" id="resultMessage"></div>
+                
+                <div class="result-buttons">
+                    <button class="action-btn replay-btn" id="replayBtn">
+                        <i class="fas fa-redo"></i> Rejouer
+                    </button>
+                    <button class="action-btn change-btn" id="changeBtn">
+                        <i class="fas fa-exchange-alt"></i> Changer de jumelle
+                    </button>
+                    <button class="action-btn home-btn" id="resultHomeBtn">
+                        <i class="fas fa-home"></i> Accueil
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page de la galerie -->
+    <div class="page" id="galleryPage">
+        <div class="container">
+            <h1 class="gallery-title">Galerie Souvenirs</h1>
+            
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-tab="jeanne">Jeanne</button>
+                <button class="gallery-tab" data-tab="jeannette">Jeannette</button>
+                <button class="gallery-tab" data-tab="both">Toutes les deux 👯‍♀️</button>
+            </div>
+            
+            <div class="media-grid" id="mediaGrid">
+    <!-- Les photos et vidéos seront générées dynamiquement -->
+</div>
+            
+            <div class="emotional-message">
+    <h3>Moments partagés ❤️</h3>
+    <p>Photos et vidéos de souvenirs uniques.<br>
+    Joyeux anniversaire à deux âmes uniques.</p>
+    
+    <button class="action-btn home-btn" id="galleryHomeBtn" style="margin-top: 30px;">
+        <i class="fas fa-home"></i> Retour à l'accueil
+    </button>
+</div>
+        </div>
+    </div>
+
+    <!-- Confetti (éléments créés dynamiquement) -->
+    <!-- Lightbox pour les photos (plein écran) -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+    <div class="lightbox-container">
+        <div class="lightbox-navigation">
+            <button class="nav-btn-lightbox" id="prevBtn" title="Précédent">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn-lightbox" id="nextBtn" title="Suivant">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <img class="lightbox-image" id="lightboxImage" src="" alt="" onclick="toggleLightbox()">
+        
+        <div class="lightbox-info">
+            <div id="lightboxTitle"></div>
+            <div class="lightbox-counter" id="lightboxCounter"></div>
+        </div>
+        
+        <div class="lightbox-controls">
+            <button class="lightbox-btn" id="fullscreenBtn" title="Plein écran">
+                <i class="fas fa-expand"></i>
+            </button>
+            <button class="lightbox-btn" id="closeLightboxBtn" title="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+</div>
+   <footer>
+    <p>
+        Créé par 
+        <a href="https://mon-portfolio-festof.netlify.app/" target="_blank" rel="noopener noreferrer" id="festofLink">
+            
+            FESTOF
+        </a> 
+        pour l'anniversaire de Jeanne et Jeannette
+    </p>
+</footer>
+
+    <script>
+
+        
+        // Données du site
+        const appData = {
+            
+            currentPage: 'home',
+            selectedTwin: '',
+            selectedGallery: '' ,
+            quizData: {
+                jeanne: [
+                    {
+    question: "Quelle est la boisson préférée de Jeanne ?",
+    options: ["Eau fraîche", "Jus de bissap", "Soda", "Café"],
+    correct: 1
+},
+{
+    question: "Quel est le plat préféré de Jeanne ?",
+    options: ["Riz blanc + sauce", "Pizza", "Riz au gras", "Pâte"],
+    correct: 2
+},
+{
+    question: "Quelle est la chanson préférée de Jeanne ?",
+    options: ["Gospel", "Une chanson de Dadju", "Rap", "Musique traditionnelle"],
+    correct: 1
+},
+{
+    question: "Quel est l’artiste préféré de Jeanne ?",
+    options: ["Aya Nakamura", "Dadju", "Burna Boy", "Rihanna"],
+    correct: 1
+},
+{
+    question: "Quel est le fruit préféré de Jeanne ?",
+    options: ["Orange", "Mangue", "Banane", "Pastèque"],
+    correct: 1
+},
+{
+    question: "Quel pays Jeanne rêve-t-elle de visiter ?",
+    options: ["Canada", "France", "Maroc", "États-Unis"],
+    correct: 3
+},
+{
+    question: "Quel est le vêtement préféré de Jeanne ?",
+    options: ["Jean", "Robe", "T-shirt", "Jupe"],
+    correct: 0
+},
+{
+    question: "Quelle est la série préférée de Jeanne ?",
+    options: ["Prison Break", "Elite", "La Casa de Papel", "Vikings"],
+    correct: 0
+},
+{
+    question: "Quel est le livre préféré de Jeanne ?",
+    options: ["Livre religieux", "Roman romantique", "Biographie", "Livre scolaire"],
+    correct: 1
+},
+{
+    question: "Quelle couleur Jeanne déteste-t-elle le plus ?",
+    options: ["Vert", "Gris", "Marron", "Jaune"],
+    correct: 2
+},
+{
+    question: "Quel est le jeu préféré de Jeanne ?",
+    options: ["Dames", "Ludo", "Cartes", "Scrabble"],
+    correct: 1
+},
+{
+    question: "Quel est son endroit préféré pour se détendre ?",
+    options: ["Sa chambre", "La plage", "Chez une amie", "Le salon"],
+    correct: 0
+},
+{
+    question: "Quelle est l’application préférée de Jeanne ?",
+    options: ["WhatsApp", "Instagram", "TikTok", "Facebook"],
+    correct: 0
+},
+{
+    question: "Quel est le réseau social préféré de Jeanne ?",
+    options: ["TikTok", "Instagram", "Facebook", "Twitter"],
+    correct: 1
+},
+{
+    question: "Quel cadeau Jeanne aime-t-elle le plus recevoir ?",
+    options: ["Parfum", "Attentions sincères", "Vêtements", "Argent"],
+    correct: 1
+},
+{
+    question: "Quelle qualité apprécie-t-elle le plus chez les autres ?",
+    options: ["Respect", "Sincérité", "Générosité", "Humour"],
+    correct: 0
+},
+{
+    question: "Quel est le plus grand rêve de Jeanne ?",
+    options: ["Voyager", "Réussir professionnellement", "Être célèbre", "Créer une entreprise"],
+    correct: 1
+},
+{
+    question: "Quelle est la plus grande peur de Jeanne ?",
+    options: ["La solitude", "L’échec", "La maladie", "L’obscurité"],
+    correct: 1
+},
+{
+    question: "Quel plat Jeanne déteste-t-elle le plus ?",
+    options: ["Plats trop gras", "Plats épicés", "Riz", "Sauce"],
+    correct: 0
+},
+{
+    question: "Quel est l’animal préféré de Jeanne ?",
+    options: ["Chien", "Chat", "Oiseau", "Lapin"],
+    correct: 0
+},
+{
+    question: "Qu’est-ce qui rend Jeanne le plus heureuse ?",
+    options: ["Les surprises", "Le repos", "Les moments en famille", "L’argent"],
+    correct: 2
+},
+{
+    question: "Quel est le signe astrologique de Jeanne ?",
+    options: ["Capricorne", "Balance", "Cancer", "Lion"],
+    correct: 0
+},
+{
+    question: "Quel âge a Jeanne ?",
+    options: ["19 ans", "20 ans", "21 ans", "18 ans"],
+    correct: 1
+},
+{
+    question: "Quel est le mois d’anniversaire de Jeanne ?",
+    options: ["Janvier", "Août", "Octobre", "Juillet"],
+    correct: 0
+},
+{
+    question: "Quelle est la taille approximative de Jeanne ?",
+    options: ["1m60", "1m58", "1m70", "1m58"],
+    correct: 1
+},
+{
+    question: "Quelle est la pointure de Jeanne ?",
+    options: ["38", "39", "37", "40"],
+    correct: 0
+},
+{
+    question: "Jeanne est-elle droitière ou gauchère ?",
+    options: ["Droitière", "Gauchère", "Les deux", "Aucune"],
+    correct: 0
+},
+{
+    question: "Quel est le surnom de Jeanne ?",
+    options: ["Jaja", "Jea", "JJ", "Nana"],
+    correct: 0
+},
+{
+    question: "Quel est le nombre préféré de Jeanne ?",
+    options: ["5", "7", "3", "9"],
+    correct: 1
+},
+{
+    question: "Combien de frères a Jeanne ?",
+    options: ["1", "2", "0", "3"],
+    correct: 0
+},
+{
+    question: "Combien de sœurs a Jeanne ?",
+    options: ["1", "2", "3", "0"],
+    correct: 1
+},
+{
+    question: "Quel téléphone utilise Jeanne ?",
+    options: ["Infinix", "Tecno", "Samsung", "iPhone"],
+    correct: 2
+},
+{
+    question: "Comment réagit Jeanne quand elle est en colère ?",
+    options: ["Elle parle directement", "Elle garde le silence", "Elle pleure", "Elle crie"],
+    correct: 1
+},
+{
+    question: "Jeanne préfère le jour ou la nuit ?",
+    options: ["Jour", "Nuit", "Les deux", "Aucun"],
+    correct: 0
+},
+{
+    question: "Jeanne choisit quoi : argent ou amour ?",
+    options: ["Argent", "Les deux", "Amour", "Aucun"],
+    correct: 2
+}
+
+                ],
+                jeannette: [
+                  {
+    question: "Quelle est la boisson préférée de Jeanne ?",
+    options: ["Jus naturel", "Café", "Eau", "Soda"],
+    correct: 0
+},
+{
+    question: "Quel est le plat préféré de Jeanne ?",
+    options: ["Pizza", "Riz au gras", "Pâte", "Frites"],
+    correct: 1
+},
+{
+    question: "Quelle est la chanson préférée de Jeanne ?",
+    options: ["Rap", "Gospel", "Une chanson d'Aya Nakamura", "Musique traditionnelle"],
+    correct: 2
+},
+{
+    question: "Quel est l’artiste préféré de Jeanne ?",
+    options: ["Dadju", "Rihanna", "Aya Nakamura", "Burna Boy"],
+    correct: 2
+},
+{
+    question: "Quel est le fruit préféré de Jeanne ?",
+    options: ["Mangue", "Banane", "Pomme", "Orange"],
+    correct: 0
+},
+{
+    question: "Quel pays Jeanne rêve-t-elle de visiter ?",
+    options: ["Canada", "Nigéria", "France", "Maroc"],
+    correct: 2
+},
+{
+    question: "Quel est le vêtement préféré de Jeanne ?",
+    options: ["Jean", "T-shirt", "Jupe", "Robe"],
+    correct: 3
+},
+{
+    question: "Quelle est la série préférée de Jeanne ?",
+    options: ["Elite", "La Casa de Papel", "Vikings", "Prison Break"],
+    correct: 1
+},
+{
+    question: "Quel est le livre préféré de Jeanne ?",
+    options: ["Biographie", "Roman romantique", "Livre religieux", "Livre scolaire"],
+    correct: 1
+},
+{
+    question: "Quelle couleur Jeanne déteste-t-elle le plus ?",
+    options: ["Jaune", "Noir", "Marron", "Gris"],
+    correct: 2
+},
+{
+    question: "Quel est le jeu préféré de Jeanne ?",
+    options: ["Cartes", "Scrabble", "Ludo", "Dames"],
+    correct: 2
+},
+{
+    question: "Quel est son endroit préféré pour se détendre ?",
+    options: ["La plage", "Chez une amie", "Sa chambre", "Le salon"],
+    correct: 2
+},
+{
+    question: "Quelle est l’application préférée de Jeanne ?",
+    options: ["TikTok", "WhatsApp", "Snapchat", "Facebook"],
+    correct: 1
+},
+{
+    question: "Quel est le réseau social préféré de Jeanne ?",
+    options: ["Instagram", "Twitter", "Facebook", "TikTok"],
+    correct: 0
+},
+{
+    question: "Quel cadeau Jeanne aime-t-elle le plus recevoir ?",
+    options: ["Parfum", "Attentions sincères", "Argent", "Vêtements"],
+    correct: 1
+},
+{
+    question: "Quelle qualité apprécie-t-elle le plus chez les autres ?",
+    options: ["Popularité", "Sincérité", "Beauté", "Richesse"],
+    correct: 1
+},
+{
+    question: "Quel est le plus grand rêve de Jeanne ?",
+    options: ["Voyager partout", "Être célèbre", "Réussir sa vie", "Gagner à la loterie"],
+    correct: 2
+},
+{
+    question: "Quelle est la plus grande peur de Jeanne ?",
+    options: ["L’obscurité", "La maladie", "L’échec", "La solitude"],
+    correct: 2
+},
+{
+    question: "Quel plat Jeanne déteste-t-elle le plus ?",
+    options: ["Sauce", "Plats épicés", "Riz", "Pâte"],
+    correct: 1
+},
+{
+    question: "Quel est l’animal préféré de Jeanne ?",
+    options: ["Chat", "Lapin", "Chien", "Oiseau"],
+    correct: 0
+},
+{
+    question: "Qu’est-ce qui rend Jeanne le plus heureuse ?",
+    options: ["Le travail", "Les cadeaux", "L’argent", "Les moments avec ses proches"],
+    correct: 3
+},
+{
+    question: "Quel est le signe astrologique de Jeanne ?",
+    options: ["Balance", "Cancer", "Vierge", "Lion"],
+    correct: 2
+},
+{
+    question: "Quel âge a Jeanne ?",
+    options: ["21 ans", "18 ans", "20 ans", "19 ans"],
+    correct: 2
+},
+{
+    question: "Quel est le mois d’anniversaire de Jeanne ?",
+    options: ["Décembre", "Octobre", "Août", "Janvier"],
+    correct: 3
+},
+{
+    question: "Quelle est la taille approximative de Jeanne ?",
+    options: ["1m70", "1m58", "1m55", "1m60"],
+    correct: 1
+},
+{
+    question: "Quelle est la pointure de Jeanne ?",
+    options: ["39", "37", "40", "38"],
+    correct: 3
+},
+{
+    question: "Jeanne est-elle droitière ou gauchère ?",
+    options: ["Droitière", "Gauchère", "Les deux", "Aucune"],
+    correct: 0
+},
+{
+    question: "Quel est le surnom de Jeanne ?",
+    options: ["Jenn", "Jea", "JJ", "Nana"],
+    correct: 1
+},
+{
+    question: "Quel est le nombre préféré de Jeanne ?",
+    options: ["10", "7", "3", "5"],
+    correct: 1
+},
+{
+    question: "Combien de frères a Jeanne ?",
+    options: ["2", "0", "1", "3"],
+    correct: 2
+},
+{
+    question: "Combien de sœurs a Jeanne ?",
+    options: ["3", "2", "1", "0"],
+    correct: 1
+},
+{
+    question: "Quel téléphone utilise Jeanne ?",
+    options: ["Samsung", "Tecno", "iPhone", "Infinix"],
+    correct: 1
+},
+{
+    question: "Comment réagit Jeanne quand elle est en colère ?",
+    options: ["Elle s’en va", "Elle se tait puis parle calmement", "Elle crie", "Elle pleure"],
+    correct: 2
+},
+{
+    question: "Jeanne préfère le jour ou la nuit ?",
+    options: ["Les deux", "Jour", "Nuit", "Aucun"],
+    correct: 2
+},
+{
+    question: "Jeanne choisit quoi : argent ou amour ?",
+    options: ["Les deux", "Argent", "Aucun", "Amour"],
+    correct: 3
+}
+
+                ]
+            },
+            currentQuestion: 0,
+            score: 0,
+            // Remplacer la section galleryPhotos dans appData par :
+galleryMedia: {
+    jeanne: [
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.43.jpeg', title: 'Jeanne - Photo 1' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.23.46.mp4', title: 'Jeanne - Vidéo 1' },
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.44.jpeg', title: 'Jeanne - Photo 2' },
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.45.jpeg', title: 'Jeanne - Photo 3' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.23.48.mp4', title: 'Jeanne - Vidéo 2' },
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.50.jpeg', title: 'Jeanne - Photo 4' },
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.58.jpeg', title: 'Jeanne - Photo 5' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.23.57.mp4', title: 'Jeanne - Vidéo 3' },
+       
+        { type: 'photo', url: 'image/Jeanne/WhatsApp Image 2026-01-02 at 00.23.49.jpeg', title: 'Jeanne - Photo 7' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.23.50.mp4', title: 'Jeanne - Vidéo 4' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.23.58.mp4', title: 'Jeanne - Vidéo 5' },
+        { type: 'video', url: 'image/Jeanne/WhatsApp Video 2026-01-02 at 00.24.00.mp4', title: 'Jeanne - Vidéo 6' },
+     
+    ],
+    jeannette: [
+        { type: 'photo', url: 'image/Jeannette/WhatsApp Image 2026-01-02 at 00.26.11.jpeg', title: 'Jeannette - Photo 1' },
+        { type: 'video', url: 'image/Jeannette/WhatsApp Video 2026-01-02 at 00.26.15.mp4', title: 'Jeannette - Vidéo 1' },
+        { type: 'photo', url: 'image/Jeannette/WhatsApp Image 2026-01-02 at 00.26.12.jpeg', title: 'Jeannette - Photo 2' },
+        { type: 'photo', url: 'image/Jeannette/WhatsApp Image 2026-01-02 at 00.26.21.jpeg', title: 'Jeannette - Photo 3' },
+        { type: 'video', url: 'image/Jeannette/WhatsApp Video 2026-01-02 at 00.26.20.mp4', title: 'Jeannette - Vidéo 2' },
+        { type: 'photo', url: 'image/Jeannette/WhatsApp Image 2026-01-02 at 00.26.22.jpeg', title: 'Jeannette - Photo 4' },
+
+        { type: 'video', url: 'image/Jeannette/WhatsApp Video 2026-01-02 at 00.26.21.mp4', title: 'Jeannette - Vidéo 3' },
+       
+    ],
+    both: [
+        { type: 'photo', url: 'image/les deux/WhatsApp Image 2026-01-02 at 01.00.57.jpeg', title: 'Ensemble - Photo 1' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.00.56.mp4', title: 'Ensemble - Vidéo 1' },
+        { type: 'photo', url: 'image/les deux/WhatsApp Image 2026-01-02 at 01.03.09.jpeg', title: 'Ensemble - Photo 2' },
+        { type: 'photo', url: 'image/les deux/WhatsApp Image 2026-01-02 at 01.03.40.jpeg', title: 'Ensemble - Photo 3' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.00.58.mp4', title: 'Ensemble - Vidéo 2' },
+        { type: 'photo', url: 'image/les deux/WhatsApp Image 2026-01-02 at 01.03.45.jpeg', title: 'Ensemble - Photo 4' },
+        { type: 'photo', url: 'image/les deux/WhatsApp Image 2026-01-02 at 01.03.47.jpeg', title: 'Ensemble - Photo 5' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.00.59.mp4', title: 'Ensemble - Vidéo 3' },
+       
+       
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.01.11.mp4', title: 'Ensemble - Vidéo 4' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.01.12.mp4', title: 'Ensemble - Vidéo 5' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.04.mp4', title: 'Ensemble - Vidéo 6' },
+         { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.07.mp4', title: 'Ensemble - Vidéo 7' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.11.mp4', title: 'Ensemble - Vidéo 5' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.12.mp4', title: 'Ensemble - Vidéo 6' },
+         { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.18.mp4', title: 'Ensemble - Vidéo 4' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.20.mp4', title: 'Ensemble - Vidéo 5' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.22.mp4', title: 'Ensemble - Vidéo 6' },
+         { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.24.mp4', title: 'Ensemble - Vidéo 4' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.26.mp4', title: 'Ensemble - Vidéo 5' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.29.mp4', title: 'Ensemble - Vidéo 6' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.31.mp4', title: 'Ensemble - Vidéo 6' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.33.mp4', title: 'Ensemble - Vidéo 6' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.35.mp4', title: 'Ensemble - Vidéo 6' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.36.mp4', title: 'Ensemble - Vidéo 6' },
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.39.mp4', title: 'Ensemble - Vidéo 6' },
+       
+        { type: 'video', url: 'image/les deux/WhatsApp Video 2026-01-02 at 01.03.44.mp4', title: 'Ensemble - Vidéo 6' },
+       
+        
+       
+       
+       
+    ],
+    lightboxData: {
+        images: [],        // Liste des images à afficher
+        currentIndex: 0,   // Index de l'image actuelle
+        currentCategory: '' // Catégorie actuelle (jeanne/jeannette/both)
+    },
+},
+        };
+
+
+        
+
+        // Éléments DOM
+        const pages = {
+            home: document.getElementById('homePage'),
+            choice: document.getElementById('choicePage'),
+            quiz: document.getElementById('quizPage'),
+            result: document.getElementById('resultPage'),
+            galleryChoice: document.getElementById('galleryChoicePage'), // Nouvelle page
+            gallery: document.getElementById('galleryPage')
+            
+        };
+
+        // Navigation entre les pages
+        // Fonction pour gérer l'affichage du bouton Accueil
+function updateHomeButtonVisibility() {
+    const homeBtn = document.getElementById('homeBtn');
+    const currentPage = appData.currentPage;
+    
+    // Ne pas afficher sur la page d'accueil
+    if (currentPage === 'home') {
+        homeBtn.style.display = 'none';
+    } else {
+        // Afficher sur toutes les autres pages
+        homeBtn.style.display = 'flex';
+        
+        // Ajouter un petit effet d'apparition
+        homeBtn.style.animation = 'fadeIn 0.5s ease-out';
+    }
+}
+
+// Modifiez la fonction showPage pour inclure la gestion du bouton
+function showPage(pageId) {
+    // Masquer toutes les pages
+    Object.values(pages).forEach(page => {
+        page.classList.remove('active');
+    });
+    
+    // Afficher la page demandée
+    pages[pageId].classList.add('active');
+    appData.currentPage = pageId;
+    
+    // Mettre à jour la visibilité du bouton Accueil
+    updateHomeButtonVisibility();
+    
+    // Créer des confettis pour certaines pages
+    if (pageId === 'home' || pageId === 'result') {
+        createConfetti();
+    }
+    
+    // Initialiser la page si nécessaire
+    if (pageId === 'gallery') {
+        initGallery(appData.selectedGallery); // Passer la sélection
+    }
+}
+
+        // Navigation
+        document.getElementById('homeBtn').addEventListener('click', () => showPage('home'));
+        document.getElementById('playGameBtn').addEventListener('click', () => showPage('choice'));
+       
+        // Modifiez l'événement du bouton retour dans la galerie :
+document.getElementById('galleryHomeBtn').addEventListener('click', () => {
+    // Retour au choix de galerie au lieu de l'accueil
+    showPage('galleryChoice');
+});
+        document.getElementById('resultHomeBtn').addEventListener('click', () => showPage('home'));
+
+        // Choix de la jumelle
+        document.getElementById('jeanneBtn').addEventListener('click', () => startQuiz('jeanne'));
+        document.getElementById('jeannetteBtn').addEventListener('click', () => startQuiz('jeannette'));
+
+        // Modifiez l'événement pour le bouton "Voir photos & vidéos" :
+document.getElementById('viewGalleryBtn').addEventListener('click', () => {
+    showPage('galleryChoice');
+});
+
+// Gestion des boutons de choix de galerie :
+document.getElementById('galleryJeanneBtn').addEventListener('click', () => {
+    appData.selectedGallery = 'jeanne';
+    showPage('gallery');
+});
+
+document.getElementById('galleryJeannetteBtn').addEventListener('click', () => {
+    appData.selectedGallery = 'jeannette';
+    showPage('gallery');
+});
+
+document.getElementById('galleryBothBtn').addEventListener('click', () => {
+    appData.selectedGallery = 'both';
+    showPage('gallery');
+});
+
+// Bouton retour depuis le choix de galerie :
+document.getElementById('galleryChoiceBackBtn').addEventListener('click', () => {
+    showPage('home');
+});
+
+        // Démarrer le quiz
+       // Démarrer le quiz avec des questions aléatoires
+function startQuiz(twin) {
+    appData.selectedTwin = twin;
+    appData.currentQuestion = 0;
+    appData.score = 0;
+    
+    // Sélectionner 10 questions aléatoires
+    const allQuestions = appData.quizData[twin];
+    appData.selectedQuestions = getRandomQuestions(allQuestions, 10);
+    
+    showPage('quiz');
+    updateQuizUI();
+}
+
+// === AJOUTEZ CES FONCTIONS JUSTE APRÈS LA FONCTION startQuiz ===
+
+// Fonction pour rejouer le même quiz
+function replayQuiz() {
+    // Réinitialiser le score et la question
+    appData.currentQuestion = 0;
+    appData.score = 0;
+    
+    // Sélectionner 10 nouvelles questions aléatoires pour la même jumelle
+    const allQuestions = appData.quizData[appData.selectedTwin];
+    appData.selectedQuestions = getRandomQuestions(allQuestions, 10);
+    
+    // Retourner au quiz
+    showPage('quiz');
+    updateQuizUI();
+    
+    // Ajouter des confettis
+    createConfetti();
+}
+
+// Fonction pour changer de jumelle
+function changeTwin() {
+    // Retourner à l'écran de choix de jumelle
+    showPage('choice');
+}
+
+// Fonction pour obtenir des questions aléatoires
+function getRandomQuestions(questions, count) {
+    // Copier toutes les questions
+    const shuffled = [...questions];
+    
+    // Mélanger le tableau (algorithme de Fisher-Yates)
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    
+    // Prendre les 'count' premières questions
+    return shuffled.slice(0, count);
+}
+
+        // Mettre à jour l'interface du quiz
+        // Mettre à jour l'interface du quiz
+function updateQuizUI() {
+    const quizPerson = document.getElementById('quizPerson');
+    const currentScore = document.getElementById('currentScore');
+    const questionText = document.getElementById('questionText');
+    const optionsContainer = document.getElementById('optionsContainer');
+    const feedback = document.getElementById('feedback');
+    
+    // Mettre à jour le nom et le score
+    quizPerson.textContent = `Quiz - ${appData.selectedTwin === 'jeanne' ? 'Jeanne' : 'Jeannette'}`;
+    currentScore.textContent = appData.score;
+    
+    // Obtenir la question actuelle parmi les 10 sélectionnées
+    const currentQ = appData.selectedQuestions[appData.currentQuestion];
+    
+    // Mettre à jour la question
+    questionText.textContent = currentQ.question;
+    
+    // Effacer les options précédentes
+    optionsContainer.innerHTML = '';
+    feedback.textContent = '';
+    
+    // Mélanger les options pour chaque question
+    const shuffledOptions = shuffleArray([...currentQ.options]);
+    const correctAnswerIndex = shuffledOptions.indexOf(currentQ.options[currentQ.correct]);
+    
+    // Stocker l'index correct dans les données de la question
+    currentQ.shuffledCorrect = correctAnswerIndex;
+    
+    // Ajouter les nouvelles options mélangées
+    shuffledOptions.forEach((option, index) => {
+        const button = document.createElement('button');
+        button.className = 'option-btn';
+        button.textContent = option;
+        button.addEventListener('click', () => checkAnswer(index, correctAnswerIndex));
+        optionsContainer.appendChild(button);
+    });
+}
+
+// Fonction pour mélanger un tableau
+function shuffleArray(array) {
+    const shuffled = [...array];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+}
+
+        // Vérifier la réponse
+        // Vérifier la réponse
+function checkAnswer(selectedIndex, correctIndex) {
+    const currentQ = appData.selectedQuestions[appData.currentQuestion];
+    const options = document.querySelectorAll('.option-btn');
+    const feedback = document.getElementById('feedback');
+    
+    // Désactiver tous les boutons
+    options.forEach(btn => {
+        btn.disabled = true;
+        btn.style.cursor = 'default';
+    });
+    
+    // Vérifier si la réponse est correcte
+    if (selectedIndex === correctIndex) {
+        options[selectedIndex].classList.add('correct');
+        feedback.textContent = "Correct! ✅";
+        feedback.className = "feedback correct-feedback";
+        appData.score++;
+    } else {
+        options[selectedIndex].classList.add('incorrect');
+        options[correctIndex].classList.add('correct');
+        feedback.textContent = `Incorrect! 😔`;
+        feedback.className = "feedback incorrect-feedback";
+    }
+    
+    // Passer à la question suivante après un délai
+    setTimeout(() => {
+        appData.currentQuestion++;
+        
+        if (appData.currentQuestion < 10) {
+            updateQuizUI();
+        } else {
+            showResults();
+        }
+    }, 1500);
+}
+
+        // Afficher les résultats
+        // Afficher les résultats avec des messages personnalisés
+function showResults() {
+    showPage('result');
+    
+    // Mettre à jour le score
+    document.getElementById('finalScore').textContent = `${appData.score}/10`;
+    
+    // Mettre à jour le message selon le score
+    const resultMessage = document.getElementById('resultMessage');
+    let message = '';
+    let emoji = '';
+    let colorClass = '';
+    
+    const twinName = appData.selectedTwin === 'jeanne' ? 'Jeanne' : 'Jeannette';
+    
+    if (appData.score <= 2) {
+        message = `Oh non... 😅 Tu ne connais pas grand chose sur ${twinName}... C'est le moment d'apprendre à mieux la connaître !`;
+        emoji = '😅';
+        colorClass = 'score-low';
+    } else if (appData.score >= 3 && appData.score <= 6) {
+        message = `Pas mal ! 😊 Tu connais un peu ${twinName}, mais il y a encore des choses à découvrir ! Continue comme ça !`;
+        emoji = '😊';
+        colorClass = 'score-medium';
+    } else if (appData.score >= 7 && appData.score <= 9) {
+        message = `Bravo ! 🎉 Tu connais bien ${twinName} ! Tu es presque prêt·e à gagner la surprise spéciale !`;
+        emoji = '🎉';
+        colorClass = 'score-high';
+    } else if (appData.score === 10) {
+        message = `INCROYABLE ! 🤩 PARFAIT ! Tu connais ${twinName} sur le bout des doigts ! Elle te doit un énorme câlin 🤗💕 !`;
+        emoji = '🤩';
+        colorClass = 'score-perfect';
+    }
+    
+    // Ajouter des confettis pour les bons scores
+    if (appData.score >= 7) {
+        createConfetti();
+    }
+    
+    // Appliquer les styles selon le score
+    const scoreCircle = document.querySelector('.score-circle');
+    scoreCircle.className = 'score-circle ' + colorClass;
+    
+    resultMessage.innerHTML = `<span style="font-size: 2rem; margin-right: 10px;">${emoji}</span> ${message}`;
+}
+
+        // Initialiser la galerie
+        // Modifiez la fonction initGallery :
+function initGallery(selectedTab = null) {
+    const mediaGrid = document.getElementById('mediaGrid');
+    const galleryTabs = document.querySelectorAll('.gallery-tab');
+    
+    // Si un onglet est sélectionné via le choix précédent
+    if (selectedTab && appData.selectedGallery) {
+        selectedTab = appData.selectedGallery;
+    }
+    
+    // Vider la grille
+    mediaGrid.innerHTML = '';
+    const activeTab = selectedTab || document.querySelector('.gallery-tab.active').dataset.tab;
+    
+    // Activer l'onglet correspondant dans la galerie
+    galleryTabs.forEach(tab => {
+        tab.classList.remove('active');
+        if (tab.dataset.tab === activeTab) {
+            tab.classList.add('active');
+        }
+    });
+    
+    // Générer le contenu média
+    generateMediaGrid(activeTab);
+    
+    // Précharger les aperçus vidéo
+    setTimeout(() => {
+        preloadVideoThumbnails();
+    }, 100);
+    
+    // Gérer les onglets
+    galleryTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            // Retirer la classe active de tous les onglets
+            galleryTabs.forEach(t => t.classList.remove('active'));
+            
+            // Ajouter la classe active à l'onglet cliqué
+            tab.classList.add('active');
+            
+            // Mettre à jour la sélection
+            appData.selectedGallery = tab.dataset.tab;
+            
+            // Générer le contenu pour l'onglet sélectionné
+            generateMediaGrid(tab.dataset.tab);
+            
+            // Précharger les nouveaux aperçus vidéo
+            setTimeout(() => {
+                preloadVideoThumbnails();
+            }, 100);
+        });
+    });
+}
+
+        // Générer les photos pour un onglet
+      function generatePhotos(tab) {
+    const photosGrid = document.getElementById('photosGrid');
+    photosGrid.innerHTML = '';
+    
+    const photos = appData.galleryPhotos[tab];
+    
+    photos.forEach((photoUrl, index) => {
+        const photoItem = document.createElement('div');
+        photoItem.className = 'photo-item';
+        photoItem.style.background = `linear-gradient(45deg, var(--primary-light), var(--secondary-light))`;
+        photoItem.style.backgroundImage = `url('${photoUrl}')`;
+        photoItem.style.backgroundSize = 'cover';
+        photoItem.style.backgroundPosition = 'center';
+        photoItem.style.backgroundRepeat = 'no-repeat';
+        photoItem.style.cursor = 'zoom-in';
+        photoItem.title = 'Cliquez pour agrandir';
+        
+        // Overlay avec icône
+        photoItem.innerHTML = `
+            <div class="photo-overlay" style="position: absolute; width: 100%; height: 100%; background: rgba(0,0,0,0.3); transition: background 0.3s ease;"></div>
+            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2; color: white; font-size: 2rem; opacity: 0.8; transition: all 0.3s ease;">
+                <i class="fas fa-search-plus"></i>
+            </div>
+            <div style="position: absolute; bottom: 10px; right: 10px; background: rgba(0,0,0,0.7); color: white; padding: 3px 8px; border-radius: 10px; font-size: 0.8rem; z-index: 2;">
+                ${index + 1}/${photos.length}
+            </div>
+        `;
+        
+        // Hover effect
+        photoItem.addEventListener('mouseenter', () => {
+            photoItem.querySelector('.photo-overlay').style.background = 'rgba(0,0,0,0.1)';
+            photoItem.querySelector('i').style.transform = 'scale(1.2)';
+            photoItem.querySelector('i').style.opacity = '1';
+        });
+        
+        photoItem.addEventListener('mouseleave', () => {
+            photoItem.querySelector('.photo-overlay').style.background = 'rgba(0,0,0,0.3)';
+            photoItem.querySelector('i').style.transform = 'scale(1)';
+            photoItem.querySelector('i').style.opacity = '0.8';
+        });
+        
+        // Ouvrir en plein écran au clic
+        photoItem.addEventListener('click', () => {
+            openLightbox(photoUrl, tab, index, photos);
+        });
+        
+        photosGrid.appendChild(photoItem);
+    });
+}
+
+        // Créer des confettis
+        function createConfetti() {
+            const colors = ['#9c27b0', '#2196f3', '#ff9800', '#4caf50'];
+            
+            for (let i = 0; i < 150; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = '-20px';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                
+                document.body.appendChild(confetti);
+                
+                // Animation des confettis
+                const animation = confetti.animate([
+                    { top: '-20px', opacity: 1, transform: `rotate(0deg) translateX(0)` },
+                    { top: Math.random() * 100 + 'vh', opacity: 0.7, transform: `rotate(${Math.random() * 360}deg) translateX(${Math.random() * 100 - 50}px)` }
+                ], {
+                    duration: Math.random() * 3000 + 2000,
+                    easing: 'cubic-bezier(0.215, 0.61, 0.355, 1)'
+                });
+                
+                // Supprimer l'élément après l'animation
+                animation.onfinish = () => {
+                    confetti.remove();
+                };
+            }
+        }
+
+        // Animations supplémentaires au chargement
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animation des boutons principaux
+            const mainButtons = document.querySelectorAll('.main-btn');
+            mainButtons.forEach((btn, index) => {
+                btn.style.animationDelay = `${index * 0.2}s`;
+            });
+            
+            // Animation des boutons de jumelles
+            const twinButtons = document.querySelectorAll('.twin-btn');
+            twinButtons.forEach((btn, index) => {
+                btn.style.animationDelay = `${index * 0.3}s`;
+            });
+            
+            // Ajouter des confettis initiaux
+            createConfetti();
+
+            appData.lightboxData = {
+        mediaItems: [],
+        currentIndex: 0,
+        category: '',
+        carouselWrapper: null,
+        isVideo: false
+    };
+        });
+
+         // Gestion de la vidéo d'introduction
+// Gestion de la vidéo d'introduction
+document.addEventListener('DOMContentLoaded', () => {
+    const introVideoContainer = document.getElementById('introVideoContainer');
+    const introVideo = document.getElementById('introVideo');
+    const skipIntroBtn = document.getElementById('skipIntroBtn');
+    
+    // Cacher le bouton de navigation pendant l'intro
+    document.getElementById('homeBtn').style.display = 'none';
+    
+    // Initialiser la vidéo mais NE PAS la démarrer
+    introVideo.muted = true;
+    introVideo.volume = 0;
+    introVideo.pause(); // S'assurer qu'elle ne joue pas
+    
+    // Afficher une vignette/écran d'attente
+    introVideo.style.opacity = '0.3';
+    introVideo.style.filter = 'blur(5px)';
+    
+    // Créer un écran d'attente visuel
+    const waitingOverlay = document.createElement('div');
+    waitingOverlay.style.position = 'absolute';
+    waitingOverlay.style.top = '0';
+    waitingOverlay.style.left = '0';
+    waitingOverlay.style.width = '100%';
+    waitingOverlay.style.height = '100%';
+    waitingOverlay.style.background = 'rgba(0, 0, 0, 0.4)';
+    waitingOverlay.style.zIndex = '9998';
+    introVideoContainer.appendChild(waitingOverlay);
+    
+    // Fonction pour démarrer la vidéo avec son
+    function startVideoWithSound() {
+        // Supprimer l'overlay d'attente
+        waitingOverlay.remove();
+        
+        // Restaurer l'apparence de la vidéo
+        introVideo.style.opacity = '1';
+        introVideo.style.filter = 'none';
+        
+        // 1. Créer un événement de clic pour débloquer l'audio
+        const clickEvent = new MouseEvent('click', {
+            view: window,
+            bubbles: true,
+            cancelable: true
+        });
+        document.dispatchEvent(clickEvent);
+        
+        // 2. Activer le son
+        introVideo.muted = false;
+        introVideo.volume = 1.0;
+        
+        // 3. Faire disparaître le bouton avec animation
+        skipIntroBtn.style.opacity = '0';
+        skipIntroBtn.style.transform = 'translateY(-30px) scale(0.8)';
+        
+        // 4. Supprimer complètement le bouton après l'animation
+        setTimeout(() => {
+            skipIntroBtn.style.display = 'none';
+        }, 500);
+        
+        // 5. Démarrer la lecture de la vidéo
+        const playPromise = introVideo.play();
+        
+        if (playPromise !== undefined) {
+            playPromise.catch(error => {
+                console.log("Erreur de lecture:", error);
+                // En cas d'erreur, passer directement au site
+                skipIntro();
+            });
+        }
+        
+        // 6. Ajouter un bouton "Passer" discret après quelques secondes
+        setTimeout(() => {
+            if (!document.getElementById('skipOverlayBtn') && introVideoContainer.style.display !== 'none') {
+                const skipOverlayBtn = document.createElement('button');
+                skipOverlayBtn.id = 'skipOverlayBtn';
+                skipOverlayBtn.innerHTML = 'Passer →';
+                skipOverlayBtn.style.position = 'absolute';
+                skipOverlayBtn.style.bottom = '20px';
+                skipOverlayBtn.style.right = '20px';
+                skipOverlayBtn.style.background = 'rgba(0, 0, 0, 0.3)';
+                skipOverlayBtn.style.color = 'white';
+                skipOverlayBtn.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                skipOverlayBtn.style.padding = '8px 15px';
+                skipOverlayBtn.style.borderRadius = '15px';
+                skipOverlayBtn.style.cursor = 'pointer';
+                skipOverlayBtn.style.fontSize = '0.9rem';
+                skipOverlayBtn.style.opacity = '0.6';
+                skipOverlayBtn.style.transition = 'all 0.3s ease';
+                skipOverlayBtn.style.zIndex = '10000';
+                skipOverlayBtn.addEventListener('click', skipIntro);
+                skipOverlayBtn.addEventListener('mouseenter', () => {
+                    skipOverlayBtn.style.opacity = '1';
+                    skipOverlayBtn.style.background = 'rgba(0, 0, 0, 0.5)';
+                    skipOverlayBtn.style.border = '1px solid rgba(255, 255, 255, 0.7)';
+                });
+                skipOverlayBtn.addEventListener('mouseleave', () => {
+                    skipOverlayBtn.style.opacity = '0.6';
+                    skipOverlayBtn.style.background = 'rgba(0, 0, 0, 0.3)';
+                    skipOverlayBtn.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                });
+                introVideoContainer.appendChild(skipOverlayBtn);
+            }
+        }, 8000);
+    }
+    
+    // Fonction pour passer l'intro
+    function skipIntro() {
+        introVideoContainer.style.opacity = '0';
+        introVideoContainer.style.pointerEvents = 'none';
+        setTimeout(() => {
+            introVideoContainer.style.display = 'none';
+            document.getElementById('homeBtn').style.display = 'flex';
+            createConfetti();
+        }, 1000);
+    }
+    
+    // Configurer le bouton principal
+    skipIntroBtn.textContent = "▶️ Cliquez sur l'ecran pour démarrer";
+    skipIntroBtn.addEventListener('click', startVideoWithSound);
+    
+    // Permettre de démarrer en cliquant sur l'écran
+    introVideoContainer.addEventListener('click', (e) => {
+        if (e.target === introVideoContainer || e.target === waitingOverlay) {
+            startVideoWithSound();
+        }
+    });
+    
+    // Quand la vidéo se termine
+    introVideo.addEventListener('ended', skipIntro);
+    
+    // Fallback: si l'utilisateur ne clique pas après 10 secondes, montrer un message d'encouragement
+    setTimeout(() => {
+        if (introVideo.paused) {
+            const encouragement = document.createElement('div');
+            encouragement.innerHTML = "Cliquez pour découvrir la surprise !";
+            encouragement.style.position = 'absolute';
+            encouragement.style.bottom = '100px';
+            encouragement.style.left = '50%';
+            encouragement.style.transform = 'translateX(-50%)';
+            encouragement.style.color = 'rgba(255, 255, 255, 0.8)';
+            encouragement.style.fontSize = '1.1rem';
+            encouragement.style.textAlign = 'center';
+            encouragement.style.animation = 'fadeInOut 2s infinite';
+            encouragement.style.zIndex = '9999';
+            encouragement.style.pointerEvents = 'none';
+            introVideoContainer.appendChild(encouragement);
+        }
+    }, 100000);
+    
+    // Fallback ultime: passer l'intro après 60 secondes d'inactivité
+    setTimeout(() => {
+        if (introVideo.paused) {
+            skipIntro();
+        }
+    }, 60000);
+});
+
+// Fonction pour la lightbox (agrandir les photos)
+function openLightbox(imageUrl, category, current, total) {
+    const lightbox = document.createElement('div');
+    lightbox.id = 'lightbox';
+    lightbox.style.cssText = `
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        cursor: pointer;
+    `;
+    
+    lightbox.innerHTML = `
+        <div style="max-width: 90%; max-height: 90%; position: relative;">
+            <img src="${imageUrl}" style="max-width: 100%; max-height: 90vh; border-radius: 10px;">
+            <div style="position: absolute; bottom: -40px; left: 0; width: 100%; text-align: center; color: white;">
+                ${category} - Photo ${current}/${total}
+            </div>
+            <button id="closeLightbox" style="position: absolute; top: -40px; right: 0; background: var(--primary-color); color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer;">
+                Fermer
+            </button>
+        </div>
+    `;
+    
+    document.body.appendChild(lightbox);
+    
+    // Fermer la lightbox
+    lightbox.addEventListener('click', (e) => {
+        if (e.target.id === 'closeLightbox' || e.target === lightbox) {
+            document.body.removeChild(lightbox);
+        }
+    });
+}
+
+// Fonction pour lire une vidéo
+// Remplacez la fonction playVideo existante par :
+function playVideo(videoUrl, videoTitle = 'Vidéo souvenir') {
+    openFullscreenVideo(videoUrl, videoTitle, [{type: 'video', url: videoUrl, title: videoTitle}], 0);
+}
+// Fonctions pour le mode plein écran
+function openLightbox(imageUrl, category, index, imagesArray) {
+    appData.lightboxData.images = imagesArray;
+    appData.lightboxData.currentIndex = index;
+    appData.lightboxData.currentCategory = category;
+    
+    const lightbox = document.getElementById('lightboxOverlay');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    
+    // Mettre à jour l'image et les infos
+    lightboxImage.src = imageUrl;
+    lightboxTitle.textContent = getCategoryName(category);
+    lightboxCounter.textContent = `${index + 1} / ${imagesArray.length}`;
+    
+    // Afficher la lightbox
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    
+    // Mettre à jour la navigation
+    updateLightboxNavigation();
+}
+
+function getCategoryName(category) {
+    switch(category) {
+        case 'jeanne': return 'Jeanne';
+        case 'jeannette': return 'Jeannette';
+        case 'both': return 'Jeanne & Jeannette';
+        default: return 'Galerie';
+    }
+}
+
+function updateLightboxNavigation() {
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    
+    // Bouton précédent
+    if (appData.lightboxData.currentIndex === 0) {
+        prevBtn.classList.add('hidden');
+    } else {
+        prevBtn.classList.remove('hidden');
+    }
+    
+    // Bouton suivant
+    if (appData.lightboxData.currentIndex === appData.lightboxData.images.length - 1) {
+        nextBtn.classList.add('hidden');
+    } else {
+        nextBtn.classList.remove('hidden');
+    }
+}
+
+function navigateLightbox(direction) {
+    const newIndex = appData.lightboxData.currentIndex + direction;
+    
+    // Vérifier les limites
+    if (newIndex < 0 || newIndex >= appData.lightboxData.images.length) {
+        return;
+    }
+    
+    // Mettre à jour l'index
+    appData.lightboxData.currentIndex = newIndex;
+    
+    // Mettre à jour l'image
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    
+    // Effet de transition
+    lightboxImage.style.opacity = '0';
+    
+    setTimeout(() => {
+        lightboxImage.src = appData.lightboxData.images[newIndex];
+        lightboxCounter.textContent = `${newIndex + 1} / ${appData.lightboxData.images.length}`;
+        lightboxImage.style.opacity = '1';
+        updateLightboxNavigation();
+    }, 200);
+}
+
+function toggleLightbox() {
+    const lightbox = document.getElementById('lightboxOverlay');
+    if (lightbox.classList.contains('active')) {
+        closeLightbox();
+    }
+}
+
+// Remplacer la fonction closeLightbox par ceci :
+function closeLightbox() {
+    const lightbox = document.getElementById('lightboxOverlay');
+    
+    // Mettre en pause toutes les vidéos actives
+    if (appData.lightboxData.activeVideos) {
+        appData.lightboxData.activeVideos.forEach(video => {
+            if (video) {
+                video.pause();
+                video.currentTime = 0;
+            }
+        });
+    }
+    
+    // Mettre en pause la vidéo plein écran si elle existe
+    const fullscreenVideo = document.getElementById('fullscreenVideo');
+    if (fullscreenVideo) {
+        fullscreenVideo.pause();
+        fullscreenVideo.currentTime = 0;
+    }
+    
+    // Fermer l'affichage
+    lightbox.classList.remove('active');
+    document.body.style.overflow = 'auto';
+    
+    // Réinitialiser après un délai
+    setTimeout(() => {
+        // Nettoyer le contenu du lightbox
+        const container = document.querySelector('.lightbox-container');
+        container.innerHTML = `
+            <div class="lightbox-navigation">
+                <button class="nav-btn-lightbox" id="prevBtn" title="Précédent">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn-lightbox" id="nextBtn" title="Suivant">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <img class="lightbox-image" id="lightboxImage" src="" alt="" onclick="toggleLightbox()">
+            
+            <div class="lightbox-info">
+                <div id="lightboxTitle"></div>
+                <div class="lightbox-counter" id="lightboxCounter"></div>
+            </div>
+            
+            <div class="lightbox-controls">
+                <button class="lightbox-btn" id="fullscreenBtn" title="Plein écran">
+                    <i class="fas fa-expand"></i>
+                </button>
+                <button class="lightbox-btn" id="closeLightboxBtn" title="Fermer">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        `;
+        
+        // Réattacher les événements de base
+        document.getElementById('prevBtn').addEventListener('click', () => navigateLightbox(-1));
+        document.getElementById('nextBtn').addEventListener('click', () => navigateLightbox(1));
+        document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+        document.getElementById('fullscreenBtn').addEventListener('click', toggleFullscreen);
+        
+        // Réinitialiser les données
+        appData.lightboxData = {
+            mediaItems: [],
+            currentIndex: 0,
+            category: '',
+            carouselWrapper: null,
+            activeVideos: [],
+            isVideo: false
+        };
+    }, 300);
+}
+
+function toggleFullscreen() {
+    const lightbox = document.getElementById('lightboxOverlay');
+    const fullscreenBtn = document.getElementById('fullscreenBtn');
+    
+    if (!document.fullscreenElement) {
+        lightbox.requestFullscreen().catch(err => {
+            console.log(`Erreur fullscreen: ${err.message}`);
+        });
+        fullscreenBtn.innerHTML = '<i class="fas fa-compress"></i>';
+    } else {
+        document.exitFullscreen();
+        fullscreenBtn.innerHTML = '<i class="fas fa-expand"></i>';
+    }
+}
+// === AJOUTEZ CE CODE JUSTE AVANT "// Événements pour la lightbox" ===
+
+// Configurer les boutons de résultats
+document.getElementById('replayBtn').addEventListener('click', replayQuiz);
+document.getElementById('changeBtn').addEventListener('click', changeTwin);
+
+// Événements pour la lightbox
+document.addEventListener('DOMContentLoaded', () => {
+    // Navigation
+    document.getElementById('prevBtn').addEventListener('click', () => navigateLightbox(-1));
+    document.getElementById('nextBtn').addEventListener('click', () => navigateLightbox(1));
+    
+    // Fermeture
+    document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+    document.getElementById('lightboxOverlay').addEventListener('click', (e) => {
+        if (e.target.id === 'lightboxOverlay') {
+            closeLightbox();
+        }
+    });
+    
+    // Plein écran
+    document.getElementById('fullscreenBtn').addEventListener('click', toggleFullscreen);
+    
+    // Navigation clavier
+    document.addEventListener('keydown', (e) => {
+        const lightbox = document.getElementById('lightboxOverlay');
+        if (lightbox.classList.contains('active')) {
+            switch(e.key) {
+                case 'Escape':
+                    closeLightbox();
+                    break;
+                case 'ArrowLeft':
+                    navigateLightbox(-1);
+                    break;
+                case 'ArrowRight':
+                    navigateLightbox(1);
+                    break;
+                case ' ':
+                case 'Enter':
+                    toggleLightbox();
+                    break;
+                case 'f':
+                case 'F':
+                    toggleFullscreen();
+                    break;
+            }
+        }
+    });
+    
+    // Gestion du plein écran
+    document.addEventListener('fullscreenchange', () => {
+        const fullscreenBtn = document.getElementById('fullscreenBtn');
+        if (!document.fullscreenElement) {
+            fullscreenBtn.innerHTML = '<i class="fas fa-expand"></i>';
+        }
+    });
+});
+
+// Navigation tactile pour mobile
+let touchStartX = 0;
+let touchEndX = 0;
+
+document.getElementById('lightboxOverlay').addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+});
+
+document.getElementById('lightboxOverlay').addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+});
+
+function handleSwipe() {
+    const minSwipeDistance = 50;
+    const distance = touchStartX - touchEndX;
+    
+    if (Math.abs(distance) > minSwipeDistance) {
+        if (distance > 0) {
+            navigateLightbox(1); // Swipe gauche → suivant
+        } else {
+            navigateLightbox(-1); // Swipe droit → précédent
+        }
+    }
+}
+
+// Remplacer toute la fonction generateMediaGrid par ceci :
+// Remplacer la fonction generateMediaGrid par ceci :
+function generateMediaGrid(tab) {
+    const mediaGrid = document.getElementById('mediaGrid');
+    mediaGrid.innerHTML = '';
+    
+    const mediaItems = appData.galleryMedia[tab];
+    
+    if (!mediaItems || mediaItems.length === 0) {
+        const emptyMessage = document.createElement('div');
+        emptyMessage.className = 'empty-message';
+        emptyMessage.style.gridColumn = '1 / -1';
+        emptyMessage.style.textAlign = 'center';
+        emptyMessage.style.padding = '50px';
+        emptyMessage.style.color = 'var(--dark-color)';
+        emptyMessage.style.opacity = '0.7';
+        emptyMessage.innerHTML = `
+            <i class="fas fa-images" style="font-size: 3rem; margin-bottom: 20px;"></i>
+            <h3>Aucun média disponible pour le moment</h3>
+            <p>Les photos et vidéos seront ajoutées prochainement.</p>
+        `;
+        mediaGrid.appendChild(emptyMessage);
+        return;
+    }
+    
+    mediaItems.forEach((media, index) => {
+        const mediaItem = document.createElement('div');
+        mediaItem.className = 'media-item';
+        mediaItem.dataset.index = index;
+        mediaItem.dataset.type = media.type;
+        
+        if (media.type === 'video') {
+            // Pour les vidéos, créer un élément vidéo avec aperçu
+            mediaItem.innerHTML = `
+                <video class="video-thumbnail" 
+                       src="${media.url}" 
+                       preload="metadata"
+                       muted
+                       loop
+                       style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px; cursor: pointer;">
+                </video>
+                <div class="media-play-btn">
+                    <i class="fas fa-play"></i>
+                </div>
+            `;
+            
+            // Ajouter l'overlay pour les vidéos aussi
+            const overlay = document.createElement('div');
+            overlay.className = 'media-overlay';
+            overlay.style.position = 'absolute';
+            overlay.style.top = '0';
+            overlay.style.left = '0';
+            overlay.style.width = '100%';
+            overlay.style.height = '100%';
+            overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.3), transparent 50%)';
+            overlay.style.borderRadius = '20px';
+            overlay.style.transition = 'background 0.3s ease';
+            overlay.style.pointerEvents = 'none';
+            mediaItem.appendChild(overlay);
+            
+            // Effets hover pour les vidéos
+            mediaItem.addEventListener('mouseenter', () => {
+                overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.5), transparent 50%)';
+                const video = mediaItem.querySelector('video');
+                if (video) video.play();
+            });
+            
+            mediaItem.addEventListener('mouseleave', () => {
+                overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.3), transparent 50%)';
+                const video = mediaItem.querySelector('video');
+                if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                }
+            });
+            
+            // Au clic, ouvrir la vidéo en plein écran
+            mediaItem.addEventListener('click', (e) => {
+                e.stopPropagation();
+                // Mettre en pause l'aperçu avant d'ouvrir
+                const video = mediaItem.querySelector('video');
+                if (video) video.pause();
+                openFullscreenVideo(media.url, media.title, mediaItems, index);
+            });
+            
+        } else {
+            // Pour les photos (inchangé)
+            mediaItem.style.backgroundImage = `url('${media.url}')`;
+            mediaItem.style.backgroundSize = 'cover';
+            mediaItem.style.backgroundPosition = 'center';
+            mediaItem.style.cursor = 'zoom-in';
+            
+            // Overlay pour effet hover
+            const overlay = document.createElement('div');
+            overlay.className = 'media-overlay';
+            overlay.style.position = 'absolute';
+            overlay.style.top = '0';
+            overlay.style.left = '0';
+            overlay.style.width = '100%';
+            overlay.style.height = '100%';
+            overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.3), transparent 50%)';
+            overlay.style.borderRadius = '20px';
+            overlay.style.transition = 'background 0.3s ease';
+            overlay.style.pointerEvents = 'none';
+            mediaItem.appendChild(overlay);
+            
+            // Effet hover
+            mediaItem.addEventListener('mouseenter', () => {
+                overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.5), transparent 50%)';
+            });
+            
+            mediaItem.addEventListener('mouseleave', () => {
+                overlay.style.background = 'linear-gradient(to top, rgba(0,0,0,0.3), transparent 50%)';
+            });
+            
+            // Au clic, ouvrir le lightbox
+            mediaItem.addEventListener('click', (e) => {
+                e.stopPropagation();
+                openMediaLightbox(mediaItems, index, tab);
+            });
+        }
+        
+        // Badge type
+        const typeBadge = document.createElement('div');
+        typeBadge.className = `media-type ${media.type}`;
+        typeBadge.textContent = media.type === 'photo' ? '📸 Photo' : '🎬 Vidéo';
+        mediaItem.appendChild(typeBadge);
+        
+        // Numéro
+        const number = document.createElement('div');
+        number.className = 'media-number';
+        number.textContent = `#${index + 1}`;
+        mediaItem.appendChild(number);
+        
+        mediaGrid.appendChild(mediaItem);
+    });
+}
+
+// Fonction pour ouvrir le lightbox des médias (photos et vidéos)
+// Remplacer la fonction openMediaLightbox par ceci :
+function openMediaLightbox(mediaItems, currentIndex, category) {
+    const lightbox = document.getElementById('lightboxOverlay');
+    const container = document.querySelector('.lightbox-container');
+    
+    // Nettoyer complètement le conteneur
+    container.innerHTML = `
+        <div class="lightbox-navigation">
+            <button class="nav-btn-lightbox" id="prevBtn" title="Précédent">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn-lightbox" id="nextBtn" title="Suivant">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div id="lightboxMediaContainer" style="width: 100%; height: 100%; position: relative; overflow: hidden;">
+            <div id="carouselWrapper" style="display: flex; width: ${mediaItems.length * 100}%; height: 100%; transform: translateX(-${currentIndex * (100 / mediaItems.length)}%); transition: transform 0.5s ease;">
+                ${mediaItems.map((media, index) => `
+                    <div class="lightbox-slide" data-index="${index}" style="width: ${100 / mediaItems.length}%; height: 100%; display: flex; align-items: center; justify-content: center; padding: 20px;">
+                        ${media.type === 'photo' 
+                            ? `<img src="${media.url}" alt="${media.title}" style="max-width: 100%; max-height: 90vh; object-fit: contain; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">`
+                            : `<video controls style="max-width: 100%; max-height: 90vh; object-fit: contain; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                                   <source src="${media.url}" type="video/mp4">
+                               </video>`
+                        }
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+        
+        <div class="lightbox-info">
+            <div id="lightboxTitle">${mediaItems[currentIndex].title}</div>
+            <div class="lightbox-counter" id="lightboxCounter">${currentIndex + 1} / ${mediaItems.length}</div>
+        </div>
+        
+        <div class="lightbox-controls">
+            <button class="lightbox-btn" id="fullscreenBtn" title="Plein écran">
+                <i class="fas fa-expand"></i>
+            </button>
+            <button class="lightbox-btn" id="closeLightboxBtn" title="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    `;
+    
+    // Stocker les données
+    appData.lightboxData = {
+        mediaItems: mediaItems,
+        currentIndex: currentIndex,
+        category: category,
+        carouselWrapper: document.getElementById('carouselWrapper'),
+        activeVideos: [] // Pour garder la trace des vidéos actives
+    };
+    
+    // Mettre en pause toutes les vidéos d'aperçu
+    document.querySelectorAll('video.video-thumbnail').forEach(video => {
+        video.pause();
+        video.currentTime = 0;
+    });
+    
+    // Réattacher les événements
+    document.getElementById('prevBtn').addEventListener('click', () => navigateLightbox(-1));
+    document.getElementById('nextBtn').addEventListener('click', () => navigateLightbox(1));
+    document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+    document.getElementById('fullscreenBtn').addEventListener('click', toggleFullscreen);
+    
+    // Détecter les vidéos dans le carrousel et les suivre
+    const videos = container.querySelectorAll('video');
+    videos.forEach(video => {
+        appData.lightboxData.activeVideos.push(video);
+        // Mettre en pause la vidéo quand elle sort de l'écran
+        video.addEventListener('pause', () => {
+            video.currentTime = 0;
+        });
+    });
+    
+    // Afficher la lightbox
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    
+    // Mettre à jour la navigation
+    updateLightboxNavigation();
+}
+
+// Fonction pour ouvrir une vidéo en plein écran
+// Remplacer la fonction openFullscreenVideo par ceci :
+function openFullscreenVideo(videoUrl, title, mediaItems, currentIndex) {
+    const lightbox = document.getElementById('lightboxOverlay');
+    const container = document.querySelector('.lightbox-container');
+    
+    // Nettoyer le conteneur
+    container.innerHTML = `
+        <div class="lightbox-navigation">
+            <button class="nav-btn-lightbox" id="prevBtn" title="Précédent">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="nav-btn-lightbox" id="nextBtn" title="Suivant">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; padding: 20px;">
+            <video id="fullscreenVideo" controls autoplay style="max-width: 100%; max-height: 90vh; border-radius: 10px; background: #000;">
+                <source src="${videoUrl}" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="lightbox-info">
+            <div id="lightboxTitle">${title}</div>
+            <div class="lightbox-counter" id="lightboxCounter">${currentIndex + 1} / ${mediaItems.length}</div>
+        </div>
+        
+        <div class="lightbox-controls">
+            <button class="lightbox-btn" id="fullscreenBtn" title="Plein écran">
+                <i class="fas fa-expand"></i>
+            </button>
+            <button class="lightbox-btn" id="closeLightboxBtn" title="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    `;
+    
+    // Stocker les données
+    appData.lightboxData = {
+        mediaItems: mediaItems,
+        currentIndex: currentIndex,
+        isVideo: true
+    };
+    
+    // Mettre en pause toutes les vidéos d'aperçu
+    document.querySelectorAll('video.video-thumbnail').forEach(video => {
+        video.pause();
+        video.currentTime = 0;
+    });
+    
+    // Réattacher les événements
+    document.getElementById('prevBtn').addEventListener('click', () => navigateLightbox(-1));
+    document.getElementById('nextBtn').addEventListener('click', () => navigateLightbox(1));
+    document.getElementById('closeLightboxBtn').addEventListener('click', closeLightbox);
+    document.getElementById('fullscreenBtn').addEventListener('click', toggleFullscreen);
+    
+    // Quand la vidéo se termine, revenir au début
+    const video = document.getElementById('fullscreenVideo');
+    video.addEventListener('ended', () => {
+        video.currentTime = 0;
+    });
+    
+    // Afficher la lightbox
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    
+    // Mettre à jour la navigation
+    updateLightboxNavigation();
+}
+
+// Mettre à jour la fonction navigateLightbox pour gérer le carrousel :
+function navigateLightbox(direction) {
+    const newIndex = appData.lightboxData.currentIndex + direction;
+    
+    // Vérifier les limites
+    if (newIndex < 0 || newIndex >= appData.lightboxData.mediaItems.length) {
+        return;
+    }
+    
+    // Mettre à jour l'index
+    appData.lightboxData.currentIndex = newIndex;
+    
+    // Si c'est un carrousel (photos)
+    if (appData.lightboxData.carouselWrapper) {
+        const totalSlides = appData.lightboxData.mediaItems.length;
+        appData.lightboxData.carouselWrapper.style.transform = 
+            `translateX(-${newIndex * (100 / totalSlides)}%)`;
+    } 
+    // Si c'est une vidéo en plein écran
+    else if (appData.lightboxData.isVideo) {
+        const video = document.getElementById('fullscreenVideo');
+        if (video) {
+            video.pause();
+            video.src = appData.lightboxData.mediaItems[newIndex].url;
+            video.load();
+            video.play();
+        }
+    }
+    
+    // Mettre à jour les infos
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxCounter = document.getElementById('lightboxCounter');
+    
+    lightboxTitle.textContent = appData.lightboxData.mediaItems[newIndex].title;
+    lightboxCounter.textContent = `${newIndex + 1} / ${appData.lightboxData.mediaItems.length}`;
+    
+    // Mettre à jour la navigation
+    updateLightboxNavigation();
+}
+
+// Ajoutez cette fonction après closeLightbox
+function pauseAllVideos() {
+    // Mettre en pause toutes les vidéos d'aperçu
+    document.querySelectorAll('video.video-thumbnail').forEach(video => {
+        video.pause();
+        video.currentTime = 0;
+    });
+    
+    // Mettre en pause toutes les vidéos dans les lightbox
+    document.querySelectorAll('.lightbox-slide video').forEach(video => {
+        video.pause();
+        video.currentTime = 0;
+    });
+    
+    // Mettre en pause la vidéo plein écran
+    const fullscreenVideo = document.getElementById('fullscreenVideo');
+    if (fullscreenVideo) {
+        fullscreenVideo.pause();
+        fullscreenVideo.currentTime = 0;
+    }
+}
+
+// Ajoutez ce code dans DOMContentLoaded ou à la fin du script
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        const lightbox = document.getElementById('lightboxOverlay');
+        if (lightbox.classList.contains('active')) {
+            closeLightbox();
+        }
+    }
+});
+
+// Fonction pour précharger les aperçus vidéo
+function preloadVideoThumbnails() {
+    const videoElements = document.querySelectorAll('.video-thumbnail');
+    
+    videoElements.forEach(video => {
+        // Marquer comme chargement
+        video.parentElement.classList.add('video-loading');
+        
+        // Quand la vidéo est chargée
+        video.addEventListener('loadeddata', () => {
+            video.parentElement.classList.remove('video-loading');
+            
+            // Jouer en boucle muet pour l'aperçu
+            video.muted = true;
+            video.loop = true;
+            
+            // Jouer uniquement au survol (géré dans generateMediaGrid)
+        });
+        
+        video.addEventListener('error', () => {
+            video.parentElement.classList.remove('video-loading');
+            // Fallback: couleur de fond
+            video.style.background = 'linear-gradient(45deg, var(--secondary-light), var(--primary-light))';
+            video.style.display = 'flex';
+            video.style.alignItems = 'center';
+            video.style.justifyContent = 'center';
+            video.innerHTML = '<i class="fas fa-video" style="font-size: 3rem; color: white;"></i>';
+        });
+    });
+}
+    </script>
+</body>
+</html>
